@@ -4,7 +4,7 @@
 ## [需求介绍](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E9%9C%80%E6%B1%82%E4%BB%8B%E7%BB%8D)
 ## [业务分析](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E4%B8%9A%E5%8A%A1%E5%88%86%E6%9E%90)
 ## [db设计](https://github.com/rrrdddmmm/GraduationDesign/wiki/db%E7%9A%84%E8%AE%BE%E8%AE%A1)
-## [接口设计]()
+## [interface设计](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E6%8E%A5%E5%8F%A3%E8%AE%BE%E8%AE%A1)
 ## [遇到问题以及解决方案]()
 ## [测试]()
 ## [总结]()
