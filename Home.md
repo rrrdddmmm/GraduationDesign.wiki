@@ -1,5 +1,5 @@
 # graduationDesign项目
-## [graduationDesign项目简单介绍]()
+## [graduationDesign项目简单介绍](https://github.com/rrrdddmmm/GraduationDesign/wiki/graduationDesign%E9%A1%B9%E7%9B%AE%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D)
 ## [环境搭建详解](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
 ## [项目结构详解](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84%E4%BB%8B%E7%BB%8D)
 ## [需求详解](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E9%9C%80%E6%B1%82%E4%BB%8B%E7%BB%8D)
