@@ -1,6 +1,6 @@
 # graduationDesign项目
 ## [环境搭建步骤](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA)
-## 项目结构介绍
+## [项目结构介绍](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E9%A1%B9%E7%9B%AE%E7%BB%93%E6%9E%84%E4%BB%8B%E7%BB%8D)
 ## 需求介绍
 ## 业务分析
 ## db设计
