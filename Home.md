@@ -6,5 +6,5 @@
 ## [db设计](https://github.com/rrrdddmmm/GraduationDesign/wiki/db%E7%9A%84%E8%AE%BE%E8%AE%A1)
 ## [interface设计](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E6%8E%A5%E5%8F%A3%E8%AE%BE%E8%AE%A1)
 ## [遇到问题以及解决方案](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E9%81%87%E5%88%B0%E9%97%AE%E9%A2%98%E4%BB%A5%E5%8F%8A%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
-## [测试]()
+## [测试](https://github.com/rrrdddmmm/GraduationDesign/wiki/%E6%B5%8B%E8%AF%95)
 ## [总结]()
